@@ -1,46 +1,45 @@
-# Pranavv S
+# Hi, I'm Pranavv S
 
-**ECE Graduate (2026) | Entry-level Cybersecurity | Web Application Security | Network Security**
+**ECE Graduate (2026) · Entry-Level Cybersecurity · Web & Network Security · Exploring AI for Defense**
 
 [Portfolio](https://pranavv0014.github.io/) · [LinkedIn](https://www.linkedin.com/in/pranavv0014/) · [Email](mailto:pranavv0014@gmail.com)
 
-I am building practical cybersecurity skills through authorized labs, security assessments and Python projects. My interests include SOC operations, application security, network analysis, vulnerability assessment and the responsible use of AI in security.
+I build practical cybersecurity skills through authorized labs, documented assessments and Python projects. I'm seeking entry-level SOC Analyst, Junior Cybersecurity Analyst, VAPT and Network Security roles.
 
-## Selected work
+## Featured work
 
-| Project | Evidence and contribution |
+| Project | What it demonstrates | Evidence |
+| --- | --- | --- |
+| **Web Application Vulnerability Assessment** | Automated Burp Scanner assessment, severity/confidence review and remediation documentation; **34 scanner-reported issue instances across 18 categories**, not manually confirmed vulnerabilities. | [Case study and sanitized report](https://github.com/pranavv0014/Web-Application-Vulnerability-Assessment) |
+| **IT Help Desk Ticket Management System** | Python CLI, ticket intake, priority selection, basic triage, search and JSON persistence. | [Source and README](https://github.com/pranavv0014/it-helpdesk-ticket-system) |
+| **Personal Expense Tracker** | OOP, input validation, modular design, category summaries and JSON persistence. | [Source and README](https://github.com/pranavv0014/personal-expense-tracker) |
+| **Cybersecurity Portfolio** | Selected projects, practical learning and professional background. | [Live site](https://pranavv0014.github.io/) · [Source](https://github.com/pranavv0014/pranavv0014.github.io) |
+
+## Practical skills
+
+| Area | Tools and concepts |
 | --- | --- |
-| [Web Application Vulnerability Assessment](https://github.com/pranavv0014/Web-Application-Vulnerability-Assessment) | Automated Burp Scanner case study; sanitized report, methodology, severity/confidence review, and remediation recommendations. Scanner observations are not manually validated findings. |
-| [IT Help Desk Ticket Management System](https://github.com/pranavv0014/it-helpdesk-ticket-system) | Python CLI for creating, prioritizing, searching and storing tickets; demonstrates basic triage and modular programming. |
-| [Personal Expense Tracker](https://github.com/pranavv0014/personal-expense-tracker) | Python OOP application with input validation, category summaries, search and JSON persistence. |
-| [Cybersecurity Portfolio](https://pranavv0014.github.io/) ([source](https://github.com/pranavv0014/pranavv0014.github.io)) | Projects, practical learning and career information. |
+| Web security | Burp Suite Community Edition, HTTP request/response inspection, headers, cookies, SQL injection lab practice |
+| Network discovery | Nmap, port scanning, service enumeration |
+| Traffic analysis | Wireshark, TCP/IP, DNS, HTTP, UDP, ICMP |
+| Programming | Python, OOP, SQL, JSON, Requests, BeautifulSoup |
+| Systems | Linux fundamentals, Git/GitHub |
 
-## Practical security learning
+## Learning in public
 
-| Area | Hands-on focus |
-| --- | --- |
-| Web security | Burp Suite, HTTP request/response inspection, parameters, cookies, SQL injection in PortSwigger Academy labs |
-| Network discovery | Nmap, ports, service enumeration and lab-based network scanning |
-| Network traffic analysis | Wireshark, TCP/IP, DNS, HTTP, UDP and ICMP in controlled environments |
-| Programming | Python, OOP, JSON, SQL, Requests, BeautifulSoup |
-| Operating systems | Linux fundamentals and command-line practice |
+- **In progress:** SQL injection on PortSwigger Web Security Academy.
+- **Practiced in labs:** Nmap network discovery and Wireshark protocol analysis.
+- **Next:** XSS, CSRF, access control, log analysis and SOC incident triage.
+- **Planned cybersecurity + AI project:** a defensive assistant that groups synthetic security logs, explains alerts and supports human review. This has not yet been implemented.
 
-**Currently working on:** Completing PortSwigger Web Security Academy's SQL Injection module; documenting reproducible observations, security impact and prevention.
+[View my transparent learning log and lab documentation template](SECURITY-LEARNING-LOG.md).
 
-Next learning priorities: XSS, CSRF, access control, log analysis and AI-assisted defensive security. These are learning goals, not claims of mastery or certification.
+## How I document security work
 
-## Documentation approach
-
-For meaningful labs I aim to document the objective, method, observations, sanitized evidence, impact, remediation and lessons learned. I distinguish automated scanner results from manually validated findings and only test systems I own or am authorized to test.
+I distinguish scanner-reported observations from manually verified findings, test only authorized systems, and publish sanitized evidence, limitations and remediation notes. AI can help with learning, documentation and analysis, but I verify its outputs against evidence.
 
 ## Education
 
 B.E. Electronics and Communication Engineering — SSM Institute of Engineering and Technology (2022–2026).
 
-## Career interests
-
-SOC Analyst L1 · Junior Cybersecurity Analyst · Security Operations Analyst · Junior Network Security Analyst · Entry-level Penetration Testing / VAPT
-
-**AI drafts; I verify.** I use AI to support learning, documentation and analysis, while checking the evidence myself.
-
-[Explore my repositories](https://github.com/pranavv0014?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/pranavv0014/)
+[Browse my repositories](https://github.com/pranavv0014?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/pranavv0014/)
